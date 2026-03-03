@@ -53,7 +53,7 @@
     "@adonisjs/auth": "^9.2.0",
     "@adonisjs/core": "^6.2.2",
     "@adonisjs/cors": "^2.2.1",
-    "@adonisjs/lucid": "^20.5.1",
+    "@adonisjs/lucid": "^21.8.2",
     "@vinejs/vine": "^1.7.1",
     "luxon": "^3.4.4",
     "pg": "^8.11.5",
